@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Placement Eligibility Checker</title>
+    <link rel="Stylesheet" href="Style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Placement Eligibility Checker</h2>
+
+        <input type="text" id="name" placeholder="Enter Name"><br>
+        <input type="number" id="cgpa" placeholder="Enter CGPA"><br>
+        <input type="number" id="tenth" placeholder="10th Percentage"><br>
+        <input type="number" id="twelfth" placeholder="12th Percentage"><br>
+        <input type="text" id="skills" placeholder="Skills (Java, Python, C)"><br>
+        <input type="number" id="backlogs" placeholder="Active Backlogs"><br>
+
+        <button onclick="checkEligibility()">Check Eligibility</button>
+        <div class="progress-bar">
+          <div id="progress"></div>
+       </div>
+
+<h3 id="result"></h3>
+<h3 id="companies"></h3>
+<h3 id="suggestions"></h3>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
